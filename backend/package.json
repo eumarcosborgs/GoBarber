@@ -23,7 +23,7 @@
     "reflect-metadata": "^0.1.13",
     "ts-node-dev": "^1.0.0-pre.50",
     "tsyringe": "^4.3.0",
-    "typeorm": "^0.2.25",
+    "typeorm": "^0.3.31",
     "typescript": "^3.9.6",
     "uuidv4": "^6.1.1"
   },
